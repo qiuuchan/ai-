@@ -1,0 +1,48 @@
+{
+  "name": "ai-account-manager",
+  "version": "4.0.0-open",
+  "description": "AI多账号管理器（开源版）- 支持豆包/千问/Dola等多个AI平台的多账号管理",
+  "main": "src/main.js",
+  "author": "AI Account Manager Contributors",
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/ai-account-manager",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ai-account-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/ai-account-manager/issues"
+  },
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --win",
+    "postinstall": "electron-builder install-app-deps"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.example.ai-account-manager",
+    "productName": "AI多账号管理器",
+    "directories": {
+      "output": "../../dist"
+    },
+    "files": [
+      "src/**/*",
+      "renderer/**/*",
+      "extensions/**/*",
+      "icon.png",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

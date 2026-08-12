@@ -1,0 +1,10 @@
+{
+  "name": "ai-account-manager",
+  "version": "4.0.0-open",
+  "description": "AI多账号管理器（开源版）- 支持豆包/千问/Dola等多个AI平台的多账号管理",
+  "main": "app-asar-extracted/src/main.js",
+  "author": "AI Account Manager Contributors",
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/ai-account-manager",
+  "private": true
+}

@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+release/
+out/
+*.asar
+
+# Runtime data
+data/
+AIAccountManager/
+electron-user-data/
+external-login-profiles/
+backups/
+debug-dola-media/
+debug-doubao-video/
+license.json
+device.json
+account-import-pending.json
+account-import-error.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Electron
+Cache/
+Code Cache/
+GPUCache/
